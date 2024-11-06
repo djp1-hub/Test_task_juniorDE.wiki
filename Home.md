@@ -1,1 +1,1 @@
-Welcome to the Test_task_juniorDE wiki!
+[read_file.py](https://github.com/djp1-hub/Test_task_juniorDE/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D0%B0-read_file.py)
